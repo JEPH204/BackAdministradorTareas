@@ -40,6 +40,9 @@ public class Task {
     @NotBlank(message = "El estado es requerido")
     private String status;
 
+    // Etiqueta opcional (Estudio, Trabajo, Personal...). Los valores los define el frontend
+    private String tag;
+
     private Boolean hasChecklist = false;
 
     @ElementCollection(fetch = FetchType.EAGER)
@@ -107,6 +110,14 @@ public class Task {
 
     public void setStatus(String status) {
         this.status = status;
+    }
+
+    public String getTag() {
+        return tag;
+    }
+
+    public void setTag(String tag) {
+        this.tag = tag;
     }
 
     public Boolean getHasChecklist() {

@@ -48,6 +48,7 @@ public class TaskController {
                     task.setStartDate(taskDetails.getStartDate());
                     task.setDueDate(taskDetails.getDueDate());
                     task.setStatus(taskDetails.getStatus());
+                    task.setTag(taskDetails.getTag());
                     task.setHasChecklist(taskDetails.getHasChecklist());
                     // Reemplaza el checklist completo
                     task.getChecklist().clear();
